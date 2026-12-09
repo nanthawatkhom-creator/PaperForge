@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 04a7325d25a62b0419824ff836aa08bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3688994730001189055
+    second: ui_logo_paperforge_0
+  - first:
+      213: -1238914637797597688
+    second: ui_logo_paperforge_1
+  - first:
+      213: 8800881572354122871
+    second: ui_logo_paperforge_2
+  - first:
+      213: -8791347683630148983
+    second: ui_logo_paperforge_3
+  - first:
+      213: 8583032957972250447
+    second: ui_logo_paperforge_4
+  - first:
+      213: 8370916535170004084
+    second: ui_logo_paperforge_5
+  - first:
+      213: 8990323835751510385
+    second: ui_logo_paperforge_6
+  - first:
+      213: -8444465771886154595
+    second: ui_logo_paperforge_7
+  - first:
+      213: -1019849752824697012
+    second: ui_logo_paperforge_8
+  - first:
+      213: 3380698243495546378
+    second: ui_logo_paperforge_9
+  - first:
+      213: -8460540052364123168
+    second: ui_logo_paperforge_10
+  - first:
+      213: 156203925918246084
+    second: ui_logo_paperforge_11
+  - first:
+      213: 831207401678608976
+    second: ui_logo_paperforge_12
+  - first:
+      213: 48619353067284662
+    second: ui_logo_paperforge_13
+  - first:
+      213: 6182379023576930276
+    second: ui_logo_paperforge_14
+  - first:
+      213: 3481305307074898814
+    second: ui_logo_paperforge_15
+  - first:
+      213: 3011291136416597256
+    second: ui_logo_paperforge_16
+  - first:
+      213: 6476377098500499677
+    second: ui_logo_paperforge_17
+  - first:
+      213: 9177901647312626305
+    second: ui_logo_paperforge_18
+  - first:
+      213: -298170473221080970
+    second: ui_logo_paperforge_19
+  - first:
+      213: -3788323478181197498
+    second: ui_logo_paperforge_20
+  - first:
+      213: 4518977164870382378
+    second: ui_logo_paperforge_21
+  - first:
+      213: -8066407852999968262
+    second: ui_logo_paperforge_22
+  - first:
+      213: 2283237376132504793
+    second: ui_logo_paperforge_23
+  - first:
+      213: -669911887080119130
+    second: ui_logo_paperforge_24
+  - first:
+      213: 9069773032870017251
+    second: ui_logo_paperforge_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_logo_paperforge_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 154
+        width: 124
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8420c6921f13330800000000000000
+      internalID: 3688994730001189055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 155
+        width: 78
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80eda0373bd7ecee0800000000000000
+      internalID: -1238914637797597688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 171
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774e2763923032a70800000000000000
+      internalID: 8800881572354122871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 155
+        width: 78
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982954c3cdbdef580800000000000000
+      internalID: -8791347683630148983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 154
+        width: 124
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ff76b100f0d1770800000000000000
+      internalID: 8583032957972250447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 154
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474704bdc387b2470800000000000000
+      internalID: 8370916535170004084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 152
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17132b555eb04cc70800000000000000
+      internalID: 8990323835751510385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_7
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 154
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ce7c40f1b3fca80800000000000000
+      internalID: -8444465771886154595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 46
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f2d9e9d04c8d1f0800000000000000
+      internalID: -1019849752824697012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 59
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ec6580427aaee20800000000000000
+      internalID: 3380698243495546378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 59
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e32fd2f5af169a80800000000000000
+      internalID: -8460540052364123168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_11
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 59
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4e0ec94a2fa2200800000000000000
+      internalID: 156203925918246084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_12
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 58
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a9ab75aba098b00800000000000000
+      internalID: 831207401678608976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_13
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 59
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8e8c44b0bbca000800000000000000
+      internalID: 48619353067284662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_14
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 58
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7112f57f83cc550800000000000000
+      internalID: 6182379023576930276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_15
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 58
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ba1e66bb4105030800000000000000
+      internalID: 3481305307074898814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 58
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805c46585514ac920800000000000000
+      internalID: 3011291136416597256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 47
+        width: 58
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8e89368a6b0e950800000000000000
+      internalID: 6476377098500499677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_18
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 33
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182aa8febe47e5f70800000000000000
+      internalID: 9177901647312626305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_19
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 22
+        width: 125
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678b52dc88facdbf0800000000000000
+      internalID: -298170473221080970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_20
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 14
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649ccb43edb2d6bc0800000000000000
+      internalID: -3788323478181197498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_21
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 32
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a237334f9c1a6be30800000000000000
+      internalID: 4518977164870382378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_22
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 14
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9f38c9bcc5e0090800000000000000
+      internalID: -8066407852999968262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_23
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 22
+        width: 125
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcd546eb40bfaf10800000000000000
+      internalID: 2283237376132504793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_24
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 33
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a427c320bef3b6f0800000000000000
+      internalID: -669911887080119130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_logo_paperforge_25
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 9
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e872a9058e4edd70800000000000000
+      internalID: 9069773032870017251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_logo_paperforge_0: 3688994730001189055
+      ui_logo_paperforge_1: -1238914637797597688
+      ui_logo_paperforge_10: -8460540052364123168
+      ui_logo_paperforge_11: 156203925918246084
+      ui_logo_paperforge_12: 831207401678608976
+      ui_logo_paperforge_13: 48619353067284662
+      ui_logo_paperforge_14: 6182379023576930276
+      ui_logo_paperforge_15: 3481305307074898814
+      ui_logo_paperforge_16: 3011291136416597256
+      ui_logo_paperforge_17: 6476377098500499677
+      ui_logo_paperforge_18: 9177901647312626305
+      ui_logo_paperforge_19: -298170473221080970
+      ui_logo_paperforge_2: 8800881572354122871
+      ui_logo_paperforge_20: -3788323478181197498
+      ui_logo_paperforge_21: 4518977164870382378
+      ui_logo_paperforge_22: -8066407852999968262
+      ui_logo_paperforge_23: 2283237376132504793
+      ui_logo_paperforge_24: -669911887080119130
+      ui_logo_paperforge_25: 9069773032870017251
+      ui_logo_paperforge_3: -8791347683630148983
+      ui_logo_paperforge_4: 8583032957972250447
+      ui_logo_paperforge_5: 8370916535170004084
+      ui_logo_paperforge_6: 8990323835751510385
+      ui_logo_paperforge_7: -8444465771886154595
+      ui_logo_paperforge_8: -1019849752824697012
+      ui_logo_paperforge_9: 3380698243495546378
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
