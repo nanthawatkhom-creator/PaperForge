@@ -42,6 +42,41 @@ namespace PaperForge.EditorTools
         [MenuItem("PAPERFORGE/Build & Setup Complete Game (1-Click)")]
         public static void BuildCompleteGameMenu() => BuildCompleteGame(showPopup: true);
 
+        [MenuItem("PAPERFORGE/Build WebGL for itch.io")]
+        public static void BuildWebGLForItch()
+        {
+            BuildCompleteGame(showPopup: false);
+
+            string outputDir = "D:/PaperForge/WebGLBuild";
+            if (Directory.Exists(outputDir))
+                Directory.Delete(outputDir, true);
+            Directory.CreateDirectory(outputDir);
+
+            PlayerSettings.defaultWebScreenWidth = 1280;
+            PlayerSettings.defaultWebScreenHeight = 720;
+            PlayerSettings.runInBackground = true;
+            PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
+            PlayerSettings.WebGL.decompressionFallback = true;
+            PlayerSettings.WebGL.dataCaching = true;
+
+            var options = new BuildPlayerOptions
+            {
+                scenes = new[] { "Assets/Scenes/PaperForgeMain.unity" },
+                locationPathName = outputDir,
+                target = BuildTarget.WebGL,
+                options = BuildOptions.None
+            };
+
+            Debug.Log("[PAPERFORGE] Starting WebGL build to: " + outputDir);
+            var report = BuildPipeline.BuildPlayer(options);
+            Debug.Log("[PAPERFORGE] WebGL Build Result: " + report.summary.result + " | Errors: " + report.summary.totalErrors + " | Size: " + report.summary.totalSize + " bytes");
+
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                throw new System.Exception("WebGL Build failed with " + report.summary.totalErrors + " error(s).");
+            }
+        }
+
         public static void BuildCompleteGame(bool showPopup = true)
         {
             Debug.Log("[PAPERFORGE] Starting 1-Click Complete Setup...");
@@ -66,6 +101,10 @@ namespace PaperForge.EditorTools
             PlayerSettings.productName = "PAPERFORGE";
             PlayerSettings.defaultScreenWidth = 1280;
             PlayerSettings.defaultScreenHeight = 720;
+            PlayerSettings.defaultWebScreenWidth = 1280;
+            PlayerSettings.defaultWebScreenHeight = 720;
+            PlayerSettings.runInBackground = true;
+            PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
             PlayerSettings.WebGL.decompressionFallback = true;
 
             // 4. Create & Populate Main Playable Scene
