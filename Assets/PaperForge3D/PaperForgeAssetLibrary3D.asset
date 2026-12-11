@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77a379032978cc84bb5a2de1df1f627a, type: 3}
+  m_Name: PaperForgeAssetLibrary3D
+  m_EditorClassIdentifier: Assembly-CSharp::PaperForge.Visual3D.PaperForgeAssetLibrary3D
+  heroAnimSet: {fileID: 11400000, guid: 411c8fa2dd3758a4c918f63973a05cc0, type: 2}
+  cutoutLitMaterial: {fileID: 2100000, guid: ec2d93a0154b86542af9f05c84cbadbc, type: 2}
+  contactShadowMaterial: {fileID: 2100000, guid: 210119e396739624fb00d834fa1a0903, type: 2}
+  enemySpiderFrames:
+  - {fileID: 571976285617534191, guid: 65d0d96c848837044888c4058b51e744, type: 3}
+  - {fileID: -487047599, guid: 65d0d96c848837044888c4058b51e744, type: 3}
+  - {fileID: 192683238, guid: 65d0d96c848837044888c4058b51e744, type: 3}
+  - {fileID: -1303800803, guid: 65d0d96c848837044888c4058b51e744, type: 3}
+  enemySprinterFrames:
+  - {fileID: -13962567, guid: a55b7fb0435723a47a41fa81996ac229, type: 3}
+  - {fileID: -236321618, guid: a55b7fb0435723a47a41fa81996ac229, type: 3}
+  - {fileID: 1514058619, guid: a55b7fb0435723a47a41fa81996ac229, type: 3}
+  - {fileID: 2087256496, guid: a55b7fb0435723a47a41fa81996ac229, type: 3}
+  enemySpitterFrames:
+  - {fileID: -8624431132468825972, guid: b7ba3aa377cf47349ade6d9cf22f06df, type: 3}
+  - {fileID: 2007021701, guid: b7ba3aa377cf47349ade6d9cf22f06df, type: 3}
+  - {fileID: 53890988, guid: b7ba3aa377cf47349ade6d9cf22f06df, type: 3}
+  - {fileID: 1764131729, guid: b7ba3aa377cf47349ade6d9cf22f06df, type: 3}
+  enemyStaplerFrames:
+  - {fileID: 3125403273607340794, guid: 8d98e65f91f314a4a9c81cf9c9929d4f, type: 3}
+  - {fileID: 1070907660, guid: 8d98e65f91f314a4a9c81cf9c9929d4f, type: 3}
+  - {fileID: -770670953, guid: 8d98e65f91f314a4a9c81cf9c9929d4f, type: 3}
+  - {fileID: 1597016097, guid: 8d98e65f91f314a4a9c81cf9c9929d4f, type: 3}
+  enemyKamikazeFrames:
+  - {fileID: 2118175937, guid: 472b74fb3d7701544a6f6556f4ded225, type: 3}
+  - {fileID: 710708901, guid: 472b74fb3d7701544a6f6556f4ded225, type: 3}
+  - {fileID: -225215240, guid: 472b74fb3d7701544a6f6556f4ded225, type: 3}
+  - {fileID: -1961681538, guid: 472b74fb3d7701544a6f6556f4ded225, type: 3}
+  bossEraserFrames:
+  - {fileID: -1098768470909668826, guid: 1e8be4f1255ecf4429f6423ec9d5b5df, type: 3}
+  - {fileID: -2136554218, guid: 1e8be4f1255ecf4429f6423ec9d5b5df, type: 3}
+  - {fileID: 1398245805, guid: 1e8be4f1255ecf4429f6423ec9d5b5df, type: 3}
+  - {fileID: 1899948668, guid: 1e8be4f1255ecf4429f6423ec9d5b5df, type: 3}
+  projCraneFrames:
+  - {fileID: 5682290129283221621, guid: dd5c07a449fafef468491ab9858651a6, type: 3}
+  - {fileID: -316214710, guid: dd5c07a449fafef468491ab9858651a6, type: 3}
+  - {fileID: -1916420477, guid: dd5c07a449fafef468491ab9858651a6, type: 3}
+  - {fileID: -1604336936, guid: dd5c07a449fafef468491ab9858651a6, type: 3}
+  vfxExplosionFrames:
+  - {fileID: -8309982523070486074, guid: 833216a3fd08f74418ea960b421010a1, type: 3}
+  - {fileID: 110182925, guid: 833216a3fd08f74418ea960b421010a1, type: 3}
+  - {fileID: 104688255, guid: 833216a3fd08f74418ea960b421010a1, type: 3}
+  - {fileID: 1116773779, guid: 833216a3fd08f74418ea960b421010a1, type: 3}
+  vfxConfettiFrames:
+  - {fileID: -1939762546, guid: d277414a76ebdf6448e0fe1e1af321d0, type: 3}
+  - {fileID: -136659546, guid: d277414a76ebdf6448e0fe1e1af321d0, type: 3}
+  - {fileID: -2142517509, guid: d277414a76ebdf6448e0fe1e1af321d0, type: 3}
+  - {fileID: -2067914343, guid: d277414a76ebdf6448e0fe1e1af321d0, type: 3}
+  objWaxSealFrames:
+  - {fileID: 2719048490186600041, guid: 6ac44e6fc284cc043a42786046208d00, type: 3}
+  - {fileID: 1922502965, guid: 6ac44e6fc284cc043a42786046208d00, type: 3}
+  - {fileID: -1433708333, guid: 6ac44e6fc284cc043a42786046208d00, type: 3}
+  - {fileID: -1315976088, guid: 6ac44e6fc284cc043a42786046208d00, type: 3}
+  weaponSprites:
+  - {fileID: 21300000, guid: 56df4fb2c4d0d7d46b2559f5d6d41b42, type: 3}
+  - {fileID: 21300000, guid: aa148a2714f14914a9aa85f9ed75f4e3, type: 3}
+  - {fileID: 21300000, guid: ef4b274585234a740994bce313f7c07e, type: 3}
+  - {fileID: 21300000, guid: 4761fda31dee7fd4592ca2cff817e986, type: 3}
+  vfxArmorShieldBadge: {fileID: 21300000, guid: 36a920d1cf8e1bb4c86ef1c8bce64c1a, type: 3}
+  vfxCritBurstBadge: {fileID: 21300000, guid: ef57b74c888b5ef4096f843b3af6a071, type: 3}
+  vfxSumieSlashTex: {fileID: 2800000, guid: b29f1af49c848524cbf8cadd5c3371d5, type: 3}
+  vfxSketchDangerRingTex: {fileID: 2800000, guid: 379428745911d6141a88753c16966d87, type: 3}
+  uiAimReticleTex: {fileID: 2800000, guid: ae413bed5623c9045b25aae34d05c7a2, type: 3}
+  vfxSumieVortexCircle: {fileID: 21300000, guid: 9c314af6c720dad4b96aeb38396904a4, type: 3}
+  vfxEclipseDomainCircle: {fileID: 21300000, guid: 7467472a15a258544ac4d3cece6fb810, type: 3}
+  vfxInkFlashRibbon: {fileID: 21300000, guid: 45fc7c8e581c0404b90eaabce2c60642, type: 3}
+  vfxVermilionHankoStamp: {fileID: 21300000, guid: 1aa96534fadbaca419173523074db5cb, type: 3}
+  vfxSkyBrushPillar: {fileID: 21300000, guid: 5a736471a059db34ea4a59af497d8fe6, type: 3}
+  iconSkillQDashSlash: {fileID: 21300000, guid: 28beee34c0647f748be9796f58389198, type: 3}
+  iconSkillEGravitySeal: {fileID: 21300000, guid: 3c85a632c5647004ca1d70a18cf9b550, type: 3}
+  iconSkillRGrandEclipse: {fileID: 21300000, guid: 6d8de57e5e5d4ef45886a931bc153129, type: 3}
+  uiAnimeCutInBg: {fileID: 21300000, guid: 5076a9f5e149ff14f826dd52972c1d88, type: 3}
+  projPushpinDart: {fileID: 21300000, guid: 61c937d537b13864a9fc95c3873aa5f6, type: 3}
+  projScissorSlash: {fileID: 21300000, guid: 0991061bd2d588d4a9d5e788ee2d1e5c, type: 3}
+  projOrigamiCrane: {fileID: 21300000, guid: d42cce5ca50f15f479ef4eedcbfd6464, type: 3}
+  projInkBomb: {fileID: 21300000, guid: 27e4d3a7f16583b44b6509a7426193cb, type: 3}
+  projEnemyInkDrop: {fileID: 21300000, guid: b004fc09a138445449f8095e755e7083, type: 3}
+  pickupOrigamiStar: {fileID: 21300000, guid: 3332de3ba40d8344e98fd51bf92ec510, type: 3}
+  stickerDoubleStamp: {fileID: 21300000, guid: e128c2723410f2a458af5bf9659e4455, type: 3}
+  objGoldenWaxSeal: {fileID: 21300000, guid: 31d188fef2a0ed241848bf2ee95e62c3, type: 3}
+  uiHeroPortrait: {fileID: 21300000, guid: 7664d1d4955573a448f1013725af6ae4, type: 3}
+  uiHeroPortraitFierce: {fileID: 21300000, guid: 4dba53383fa230245a54e37be831d878, type: 3}
+  uiHeroPortraitHurt: {fileID: 21300000, guid: 52aee5c6d02387f41b888d97643392d3, type: 3}
+  uiBossIntroBanner: {fileID: 21300000, guid: 75877f18c050fc348a1ceb808cb02f08, type: 3}
+  uiHeartFull: {fileID: 21300000, guid: 4f43a699b31da1e449c65677d3d3fb0c, type: 3}
+  uiHeartEmpty: {fileID: 21300000, guid: cf710b0c1e229304fbf864189c3dc9bb, type: 3}
+  uiTornPaperPanel: {fileID: 21300000, guid: d8f868c514be233469396b04b9821d1d, type: 3}
+  uiStickerSlot: {fileID: 21300000, guid: ee052ece1c040b24e949e0aec45eaf36, type: 3}
+  uiPaperclipPointer: {fileID: 21300000, guid: 1a208808bd32b7647852c5488fce369e, type: 3}
+  bgmMenuShop: {fileID: 8300000, guid: d903c44d987c9d54baf8c2fa070ee302, type: 3}
+  bgmBattle: {fileID: 8300000, guid: 1d5b946536258b541bca341ea330e28f, type: 3}
+  bgmBoss: {fileID: 8300000, guid: 5163a9c1a60c8b940a9fcf82319c8823, type: 3}
+  sfxBrushSlash: {fileID: 8300000, guid: fde8e91aa94f9574b8aa66c001e0a1bc, type: 3}
+  sfxBrushFinisher: {fileID: 8300000, guid: 2e15d0fefb32ace47aeaa7663ce1210c, type: 3}
+  sfxPushpinShot: {fileID: 8300000, guid: 800b31c24acfbc44a992cb2167f35994, type: 3}
+  sfxCraneLaunch: {fileID: 8300000, guid: 344383686311f074d9a9daff2a63dec4, type: 3}
+  sfxMortarFire: {fileID: 8300000, guid: 8d438947cc79a5b4eb6d8376366777ac, type: 3}
+  sfxScissorSpin: {fileID: 8300000, guid: 58089da0fe36f8944a8213c88936a96c, type: 3}
+  sfxInkBarrage: {fileID: 8300000, guid: 75a8acb01373e5440843b99460f273fb, type: 3}
+  sfxPaperStormUlt: {fileID: 8300000, guid: c094bd3adc078254e99f9a25678af6aa, type: 3}
+  sfxExplosion1: {fileID: 8300000, guid: f0d9bd3821acd6344bd57d0d3f1f81ea, type: 3}
+  sfxExplosion2: {fileID: 8300000, guid: ccb0f94720f9a7a4fbc49623b20a199d, type: 3}
+  sfxDash: {fileID: 8300000, guid: 492442a01d701ad4396add3e83fca849, type: 3}
+  sfxEnemyHit: {fileID: 8300000, guid: 0657729ae730fe246b444dfcad4bd7f4, type: 3}
+  sfxArmorBreak: {fileID: 8300000, guid: b64f83426bf2bab4eb0cd22334bce4ca, type: 3}
+  sfxBossRoar: {fileID: 8300000, guid: afc8759d628208b42a7e3844ea96863d, type: 3}
